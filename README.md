@@ -1,72 +1,37 @@
+-MINORITY/FOLDER
+
+Burrneshat DCP
+Escort
+I treturi DCP
+Illyricum DCP
+Luna Park
+My Lake DCP
+Year of The Monkey DCP
+Sirin
+The Stork
+TheRiver
+Year of The MonkeyDCP
+Dokumentari Skenderbeu ne Shkup.mov
+Dokumentari Skenderbeu ne Shkup.mp4
+I_was_10_years_old (1080p)
+
+-QKK DCP SHORT/FOLDER
+
+A Child
+FRANANDVERKA_DCP_51.dcp
+Keep going
+Who did you go fishing with
+
+
+ -QKK DCP_2
+Bear Hug
+Bukuria e gomarit
+Dua
+I have never been on an airplane
+Karma
+
+-on disk
 Kam dicka per te thene_Henor Haliti
+Lobby Boy (DCDM)
 
-MINORITY
-
-  MINORITY\\BurrneshaDCP\BURRNESHA _DCP_
-
-  MINORITY\Escort_FTR_S_HR-XX_001-NR_51_2K_IND_20230221_ECP_IOP_OV
-
-  MINORITY\I treturiDCP
-	  MINORITY\I treturiDCP\1_Fahrija Blerta
-	  MINORITY\I treturiDCP\DCP
-
-
-  MINORITY\Illyricum DCP
-
-  MINORITY\LUNA PARK DCP
-
-  MINORITY\MyLakeDCP
-
-  MINORITY\SirinFinal_FTR-1_S_EN-EN_51_2K_FABR_20230805_SMPTE_OV
-
-  MINORITY\The Stork
-
-  MINORITY\TheRiver
-
-  MINORITY\Year of The MonkeyDCP
-
-  MINORITY\Dokumentari Skenderbeu ne Shkup.mov
-  MINORITY\Dokumentari Skenderbeu ne Shkup.mp4
-
-  MINORITY\i_was_10_years_old (1080p)
-
-  QKK DCP SHORT
-
-    QKK DCP SHORT\A Child
-
-  QKK DCP SHORT\FRANANDVERKA_DCP_51.dcp
-
-  QKK DCP SHORT\Keep going\DCP Keep Going
-     QKK DCP SHORT\Keep going\Keep Going.mov
-     QKK DCP SHORT\Keep going\Keep going.mp4
-
-
-  QKK DCP_2
-
-   QKK DCP SHORT\Who Did You Go Fishing With
-
-   QKK DCP_2\Bear Hug
-
-   QKK DCP_2\Bukuria e gomarit DCP
-	
-  QKK DCP_2\DUA
-    QKK DCP_2\DUA\DUA DCP
-    QKK DCP_2\DUA\Dua_FTR_HD-166_REC709_H264_24FPS_OV-STEREO_260626.mov
-    QKK DCP_2\DUA\Dua_FTR_HD-166_REC709_H264_24FPS_OV-STEREO_260626.mov 48000.pek
-    QKK DCP_2\DUA\POSTER
-    QKK DCP_2\DUA\TRAILER
-
-  QKK DCP_2\I HAVE NEVER BEEN ON AN AIRPLANE
-
-  QKK DCP_2\KARMA
-
-  QKK DCP_2\Bear Hug\bear hug vimeo.mp4
-  QKK DCP_2\Bear Hug\dcp_BearHug
-
-  QKK DCP_2\I HAVE NEVER BEEN ON AN AIRPLANE\DCP-IHAVENEVERBEENONANAIRPLANE
-  QKK DCP_2\I HAVE NEVER BEEN ON AN AIRPLANE\I HAVE NEVER BEEN ON AN AIRPLANE_H264_UHD_ENG_SUB.mov
-
-  QKK DCP_2\KARMA\INFO DCP 4K
-
-  Lobby Boy
 
